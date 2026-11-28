@@ -139,7 +139,7 @@ src/
 │   ├── InputsPage.jsx     # Role perspectives and extraction
 │   ├── AdminPage.jsx      # Roles, weights, tone and synthesis (admins)
 │   ├── ReportsPage.jsx    # Synthesis reports and comparisons
-│   └── Hackathonpage.jsx  # Concept overview and example inputs
+│   └── HackathonPage.jsx  # Concept overview and example inputs
 └── styles/
     └── global.css         # Shared styles
 ```
