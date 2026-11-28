@@ -1,0 +1,77 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-logo {
+  font-family: 'Instrument Serif', serif;
+  font-size: 20px;
+  color: var(--card-txt);
+}
+
+.login-logo span {
+  color: var(--gold-light);
+}
+
+.login-card h1 {
+  font-size: 22px;
+  color: var(--card-txt);
+  margin-bottom: 4px;
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--card-txt-2);
+}
+
+.login-field input {
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  color: var(--input-text);
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.login-field input:focus {
+  outline: none;
+  border-color: var(--input-border-focus);
+}
+
+.login-hint {
+  font-size: 13px;
+  color: var(--card-txt-2);
+  margin-top: -8px;
+}
+
+.login-error {
+  background: var(--red-bg);
+  border: 1px solid var(--red);
+  color: var(--red-light);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.login-submit {
+  margin-top: 4px;
+  width: 100%;
+}

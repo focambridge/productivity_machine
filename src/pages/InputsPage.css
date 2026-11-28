@@ -1,0 +1,171 @@
+.role-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.role-tab {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 5px 12px;
+  border: 0.5px solid var(--border);
+  border-radius: 20px;
+  background: var(--bg-3);
+  color: var(--card-txt-4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.12s;
+  white-space: nowrap;
+}
+.role-tab:hover { border-color: var(--border-3); color: var(--card-txt-2); }
+.role-tab.active { background: var(--bg-4); color: var(--card-txt); border-color: var(--border-3); }
+.role-tab.done  { color: var(--green); border-color: var(--green-bdr); }
+
+.role-tab-dot   { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.role-tab-check { color: var(--green); font-size: 9px; }
+
+/* Conversation panel */
+.convo-panel {
+  background: var(--bg-3);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.convo-header {
+  padding: 13px 16px;
+  border-bottom: 0.5px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.convo-dot  { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+.convo-name { font-size: 14px; font-weight: 600; color: var(--card-txt); }
+.convo-hint { font-size: 10px; color: var(--card-txt-4); margin-top: 1px; }
+
+/* Flag strip */
+.flag-strip {
+  padding: 9px 16px;
+  border-bottom: 0.5px solid var(--border);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.flag-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--card-txt-4);
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+.flag-btn {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 0;
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-4);
+  color: var(--card-txt-4);
+  cursor: pointer;
+  transition: all 0.12s;
+  text-align: center;
+}
+.flag-btn.sel-red   { background: #450a0a; color: var(--red);   border-color: #7F1D1D; }
+.flag-btn.sel-amber { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-bdr); }
+.flag-btn.sel-green { background: var(--green-bg2); color: var(--green); border-color: var(--green-bdr); }
+
+/* Chat input row */
+.chat-input-row {
+  padding: 12px 16px 14px;
+  border-top: 0.5px solid var(--border);
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+.chat-ta {
+  flex: 1;
+  background: var(--input-bg);
+  border: 0.5px solid var(--input-border);
+  border-radius: var(--radius-md);
+  padding: 8px 11px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--input-text);
+  resize: none;
+  line-height: 1.5;
+  transition: border-color 0.12s;
+  width: 100%;
+}
+.chat-ta:focus { outline: none; border-color: var(--input-border-focus); }
+.chat-ta::placeholder { color: var(--input-placeholder); }
+
+.chat-send {
+  background: var(--gold);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0 14px;
+  height: 38px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--cambridge-navy-deep);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.12s;
+}
+.chat-send:hover { opacity: 0.88; }
+.chat-send:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Feedback */
+.feedback-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--amber-bg);
+  border-top: 0.5px solid var(--amber-bdr);
+}
+.feedback-icon { font-size: 13px; flex-shrink: 0; }
+.feedback-text { font-size: 11px; color: var(--amber); line-height: 1.5; }
+
+/* Extracted */
+.extracted-panel {
+  background: var(--green-bg2);
+  border-top: 0.5px solid var(--green-bdr);
+  padding: 13px 16px;
+}
+.extracted-title {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 10px;
+}
+.extracted-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.extracted-field {
+  background: var(--bg-3);
+  border: 0.5px solid var(--green-bdr);
+  border-radius: var(--radius-md);
+  padding: 8px 10px;
+}
+.ext-lbl {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--card-txt-4);
+  margin-bottom: 3px;
+}
+.ext-val     { font-size: 10px; line-height: 1.5; color: var(--card-txt-2); }
+.ext-missing { color: var(--card-txt-4); font-style: italic; }

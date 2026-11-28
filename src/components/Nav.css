@@ -1,0 +1,23 @@
+.nav{background:var(--bg-overlay);border-bottom:0.5px solid var(--border-subtle);padding:0 24px;display:flex;align-items:center;gap:0;flex-shrink:0;height:72px}
+.nav-logo{font-family:var(--font-serif);font-size:44px;color:var(--cambridge-navy-deep);padding-right:20px;border-right:0.5px solid var(--border-subtle);margin-right:6px;flex-shrink:0;white-space:nowrap}
+.nav-logo span{color:var(--cambridge-gold-dark);font-style:italic}
+.nav-links{display:flex;gap:0;flex:1}
+.nav-link{font-size:11px;font-weight:500;padding:0 14px;height:72px;display:flex;align-items:center;color:var(--cambridge-navy-mid);text-decoration:none;border-bottom:2px solid transparent;transition:color .12s;letter-spacing:.2px;white-space:nowrap}
+.nav-link:hover{color:var(--cambridge-navy-deep)}
+.nav-link.active{color:var(--cambridge-navy-deep);border-bottom-color:var(--cambridge-navy-deep)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:8px;padding-left:16px}
+.nav-badge{font-family:var(--font-mono);font-size:9px;letter-spacing:.8px;color:var(--cambridge-navy-mid);background:var(--bg-1);border:0.5px solid var(--border-default);border-radius:4px;padding:3px 8px}
+.nav-badge.experiment{background:#2e1065;color:#A78BFA;border-color:#4c1d95}
+
+.nav-badge-btn{cursor:pointer;border:0.5px solid var(--border-default);background:var(--bg-1);font-family:var(--font-mono);font-size:9px;letter-spacing:.8px;color:var(--cambridge-navy-mid);border-radius:4px;padding:3px 8px;transition:border-color .12s}
+.nav-badge-btn:hover{border-color:var(--cambridge-navy-mid)}
+
+.iter-dropdown{position:relative}
+
+.iter-menu{position:absolute;top:calc(100% + 6px);right:0;background:var(--bg-3);border:0.5px solid var(--border-3);border-radius:var(--radius-md);overflow:hidden;min-width:130px;z-index:100;box-shadow:0 4px 16px rgba(0,0,0,0.3)}
+
+.iter-menu-item{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:8px 12px;font-family:var(--font-mono);font-size:10px;color:var(--card-txt-3);background:none;border:none;cursor:pointer;text-align:left;transition:background .1s}
+.iter-menu-item:hover{background:var(--bg-4);color:var(--card-txt)}
+.iter-menu-item.active{color:var(--gold)}
+
+.iter-menu-current{font-size:8px;color:var(--card-txt-4);letter-spacing:.4px;text-transform:uppercase}
